@@ -5,7 +5,7 @@ Find every animal in a photo and name it with an ImageNet-pretrained ResNet-18.
 Data: the animal subset of COCO train2017
 ([nirmalendu01/animal_dataset](https://huggingface.co/datasets/nirmalendu01/animal_dataset)), 10 classes, ~24k images.
 
-Main method (detector + classifier): a Faster R-CNN detector (ResNet-18 + FPN) finds every animal, each box is cropped, and a ResNet-18 classifier names it. It is compared with a single Faster R-CNN that predicts the 10 classes directly, and with CLIP zero-shot and majority-class baselines. All backbones start from ImageNet weights.
+Main method (detector + classifier): a Faster R-CNN detector (ResNet-18 + FPN) finds every animal, each box is cropped, and a ResNet-18 classifier names it. It is compared with a single Faster R-CNN that predicts the 10 classes directly, and with a CLIP zero-shot baseline. All backbones start from ImageNet weights.
 
 | Model                                                               | Config                                 |
 | ------------------------------------------------------------------- | -------------------------------------- |
