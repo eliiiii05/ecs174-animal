@@ -31,7 +31,6 @@ if wants cls; then  # E1 / RQ1: classifiers on ground-truth crops
   for c in C1_finetune_aug C2_finetune_noaug C3_linear_probe C4_scratch; do
     step "cls_${c%%_*}" python -m src.eval_classifier --ckpt runs/$c/best.pt --split test
   done
-  step majority python -m src.majority_baseline --split test
   step clip python -m src.clip_zeroshot --split test
 fi
 
